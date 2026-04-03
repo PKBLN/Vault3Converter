@@ -1,0 +1,11 @@
+# Build artifacts
+bin/
+obj/
+
+# Local export output
+Vault3/
+
+# User/IDE files
+.vs/
+*.user
+*.suo
